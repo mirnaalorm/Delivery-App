@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Delivery App — Courrier Register</title>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <main>
+      <img src="/logo.png" alt="Delivery App logo" class="auth-logo" />
+
+      <h1>Join as a Courrier</h1>
+
+      <form method="POST" action="/courrier/register">
+        <label>
+          Phone Number:
+          <input
+            placeholder="+1 555 000 0000"
+            type="tel"
+            name="phoneNumber"
+            required
+            pattern="^\+?[0-9\s\-]{7,20}$"
+            title="Enter a valid phone number (7 to 20 digits, optional + prefix)"
+          />
+        </label>
+
+        <label>
+          Password:
+          <input
+            placeholder="Password"
+            type="password"
+            name="password"
+            required
+            minlength="8"
+            maxlength="128"
+          />
+        </label>
+
+        <button type="submit">Create Account</button>
+      </form>
+
+      <p>
+        Already registered? <a href="/courrier/login">Log in</a>
+      </p>
+    </main>
+  </body>
+</html>

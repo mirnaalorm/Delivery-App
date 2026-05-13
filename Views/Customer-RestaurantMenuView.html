@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Delivery App — {{restaurantName}}</title>
+    <link rel="stylesheet" href="/dashboard.css" />
+  </head>
+  <body>
+    <nav>
+      <span class="brand">
+        <img src="/logo.png" alt="Delivery App logo" class="nav-logo" />
+        {{restaurantName}}
+      </span>
+
+      <a href="/home" class="nav-link">← Back</a>
+    </nav>
+
+    <div class="container">
+      <div class="card">
+        <h2>Menu</h2>
+        <ul class="item-list">
+          {{menuItems}}
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Your Cart</h2>
+        <ul class="item-list">
+          {{cartItems}}
+        </ul>
+        <p style="margin-top:1rem; font-weight:700; font-size:1.05rem;">
+          Total: <span style="color:#d86f45;">${{totalPrice}}</span>
+        </p>
+        <form method="POST" action="/order/create" style="margin-top:1rem;">
+          <input type="hidden" name="restaurantId" value="{{restaurantId}}" />
+          <button type="submit" {{checkoutDisabled}}>Place Order</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

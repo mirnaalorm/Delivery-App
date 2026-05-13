@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Deliveroo</title>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <main>
+      <img src="/logo.png" alt="Delivery App logo" class="auth-logo" />
+      <section>
+        <form method="POST" action="/auth/login">
+          <label
+            >Email Address:
+            <input
+              placeholder="Email Address"
+              type="email"
+              name="userEmail"
+              required
+               maxlength="100"
+            />
+          </label>
+          <label
+            >Password:
+            <input
+              placeholder="Password"
+              type="password"
+              name="password"
+              required
+              minlength="8"
+              maxlength="128"
+            />
+          </label>
+          <button type="submit">Log in</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

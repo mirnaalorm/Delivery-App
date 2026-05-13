@@ -1,0 +1,228 @@
+/* Pastel Food Theme — Dashboard Pages */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255, 218, 121, 0.24), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255, 154, 139, 0.18), transparent 30%),
+    #fffaf3;
+  color: #3b2f2f;
+  min-height: 100vh;
+}
+
+/* Top Nav */
+nav {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 24px rgba(95, 55, 35, 0.08);
+  border-bottom: 1px solid #ffe3c2;
+}
+
+nav .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 800;
+  font-size: 1.45rem;
+  color: #8f3f35;
+  letter-spacing: -0.02em;
+}
+
+.nav-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+nav a,
+.nav-link {
+  font-size: 0.9rem;
+  color: #d86f45;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav a:hover,
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+nav form button {
+  background: #fff4df;
+  border: 1px solid #ffd7a8;
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: inherit;
+  font-weight: 700;
+  color: #8f3f35;
+  transition:
+    background-color 0.2s,
+    transform 0.05s;
+}
+
+nav form button:hover {
+  background: #ffe8c4;
+}
+
+nav form button:active {
+  transform: scale(0.98);
+}
+
+/* Page Layout */
+.container {
+  max-width: 940px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.container h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: #8f3f35;
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 1.5rem;
+  box-shadow: 0 14px 34px rgba(95, 55, 35, 0.1);
+  border: 1px solid #ffe3c2;
+}
+
+.card h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: #8f3f35;
+  margin-bottom: 1rem;
+}
+
+/* Status Badge */
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  background: #fff0b8;
+  color: #805b00;
+  border: 1px solid #ffe28a;
+}
+
+/* List */
+ul.item-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+ul.item-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid #f6d5b8;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  background: #fffdf9;
+}
+
+ul.item-list li strong {
+  color: #8f3f35;
+}
+
+ul.item-list li small {
+  color: #8a7168;
+}
+
+/* Forms inside cards */
+.card form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card input,
+.card select {
+  padding: 11px 12px;
+  border: 1px solid #f6d5b8;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: #fffdf9;
+  color: #3b2f2f;
+}
+
+.card input:focus,
+.card select:focus {
+  outline: none;
+  border-color: #f6a77a;
+  box-shadow: 0 0 0 4px rgba(246, 167, 122, 0.2);
+}
+
+.card button {
+  background: linear-gradient(135deg, #ff9a8b, #ffb36b);
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  align-self: flex-start;
+  box-shadow: 0 8px 18px rgba(255, 154, 139, 0.24);
+}
+
+.card button:hover {
+  filter: brightness(0.98);
+}
+
+.card button:active {
+  transform: scale(0.98);
+}
+
+.card button.danger {
+  background: #fff5f2;
+  color: #c94f43;
+  border: 1px solid #ffb8ae;
+  box-shadow: none;
+}
+
+.card button.danger:hover {
+  background: #ffe9e4;
+}
+
+/* Empty state */
+.empty {
+  color: #9a8176;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Useful for generated dashboard forms inside list items */
+ul.item-list li form {
+  margin-left: auto;
+}
+
+ul.item-list li select {
+  min-width: 150px;
+}

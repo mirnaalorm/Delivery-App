@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Delivery App — Create Account</title>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <main>
+      <img src="/logo.png" alt="Delivery App logo" class="auth-logo" />
+
+      <h1>Create your account</h1>
+
+      <form method="POST" action="/auth/register">
+        <label>
+          Email Address:
+          <input
+            placeholder="you@example.com"
+            type="email"
+            name="userEmail"
+            required
+            maxlength="100"
+          />
+        </label>
+
+        <label>
+          Password:
+          <input
+            placeholder="Password"
+            type="password"
+            name="password"
+            required
+            minlength="8"
+            maxlength="128"
+          />
+        </label>
+
+        <button type="submit">Create Account</button>
+      </form>
+
+      <p>
+        Already have an account? <a href="/login">Log in</a>
+      </p>
+    </main>
+  </body>
+</html>

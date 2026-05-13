@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Delivery App — Restaurant Register</title>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <main>
+      <img src="/logo.png" alt="Delivery App logo" class="auth-logo" />
+
+      <h1>Register your Restaurant</h1>
+
+      <form method="POST" action="/restaurant/register">
+        <label>
+          Restaurant Name:
+          <input
+            placeholder="e.g. Pizza Palace"
+            type="text"
+            name="restaurantName"
+            required
+            minlength="2"
+            maxlength="100"
+          />
+        </label>
+
+        <label>
+          Password:
+          <input
+            placeholder="Password"
+            type="password"
+            name="password"
+            required
+            minlength="8"
+            maxlength="128"
+          />
+        </label>
+
+        <button type="submit">Create Account</button>
+      </form>
+
+      <p>
+        Already registered? <a href="/restaurant/login">Log in</a>
+      </p>
+    </main>
+  </body>
+</html>
